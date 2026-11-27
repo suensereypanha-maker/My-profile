@@ -37,9 +37,13 @@ jobs:
           TEXT="🚀 GitHub Push Notification
 
           📁 Project: ${PROJECT}
+
           👤 Developer: ${USER}
+
           🌿 Branch: ${BRANCH}
+
           📅 Date & Time: ${TIME}
+
           📝 Commit: ${COMMIT}
 
           ✅ Status: PUSH RECEIVED"
