@@ -508,22 +508,28 @@
                         <h2 class="text-sm font-bold text-white tracking-widest uppercase mb-4 flex items-center gap-2 border-b border-galaxyGreen/10 pb-2">
                             <i class="fa-solid fa-link text-galaxyGreen"></i> PROJECT LINKS
                         </h2>
-                        <div class="space-y-3">
-                            <div class="p-2.5 bg-spaceBlack/80 border border-galaxyGreen/10 rounded-xl hover:border-galaxyGreen/40 transition-all flex justify-between items-center group">
-                                <div>
-                                    <h4 class="text-xs font-bold text-white group-hover:text-galaxyGreen transition-colors">NebulaOS v4.1</h4>
-                                    <p class="text-[10px] text-gray-500">Distributed multi-threading system</p>
-                                </div>
-                                <a href="#" class="text-xs text-galaxyGreen p-1 bg-galaxyGreen/10 rounded hover:bg-galaxyGreen hover:text-black transition-all"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            </div>
-                            <div class="p-2.5 bg-spaceBlack/80 border border-galaxyGreen/10 rounded-xl hover:border-galaxyGreen/40 transition-all flex justify-between items-center group">
-                                <div>
-                                    <h4 class="text-xs font-bold text-white group-hover:text-galaxyGreen transition-colors">QuantumDB Cluster</h4>
-                                    <p class="text-[10px] text-gray-500">High availability sharding arrays</p>
-                                </div>
-                                <a href="#" class="text-xs text-galaxyGreen p-1 bg-galaxyGreen/10 rounded hover:bg-galaxyGreen hover:text-black transition-all"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            </div>
-                        </div>
+                        @php
+                        $projectLinks = [
+                            'https://suensereypanha-maker.github.io/Liva_skincare_laravel',
+                            'https://suensereypanha-maker.github.io/secound_skincare_liva',
+                            'https://suensereypanha-maker.github.io/third_Liva_skincare',
+                            'https://suensereypanha-maker.github.io/four_skincare_liva/index.html',
+                            'https://suensereypanha-maker.github.io/five_skincare_liva/',
+                        ];
+                        @endphp
+                        <ol class="space-y-2">
+                            @foreach ($projectLinks as $index => $link)
+                            <li>
+                                <a href="{{ $link }}" target="_blank" rel="noopener noreferrer" class="py-1.5 flex items-center justify-between gap-3 group">
+                                    <div class="flex items-center gap-2.5 min-w-0">
+                                        <span class="text-xs font-mono font-bold text-galaxyGreen shrink-0">{{ $index + 1 }}.</span>
+                                        <span class="text-xs text-gray-300 group-hover:text-galaxyGreen transition-colors truncate font-mono">{{ $link }}</span>
+                                    </div>
+                                    <span class="text-xs text-galaxyGreen p-1 rounded group-hover:bg-galaxyGreen group-hover:text-black transition-all shrink-0"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                                </a>
+                            </li>
+                            @endforeach
+                        </ol>
                     </section>
                 </div>
 
