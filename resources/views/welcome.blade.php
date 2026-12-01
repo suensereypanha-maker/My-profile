@@ -365,7 +365,7 @@
                                 class="fa-solid fa-location-dot text-galaxyGreen w-4"></i> <span
                                 class="text-gray-400">Phnom Penh, Cambodia (GMT+7)</span></li>
                         <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-galaxyGreen w-4"></i> <span
-                                class="text-gray-400">+855 85 297 773</span></li>
+                                class="text-gray-400">+855 99 57 0000 8</span></li>
                     </ul>
                     <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-galaxyGreen/10">
                         <a href="#"
